@@ -35,3 +35,7 @@
 ### 개발 일지
 
 - [[프론트엔드 캐싱 전략]]
+- [웹 폰트 최적화](https://harmonious-castanet-828.notion.site/Web-font-a7625b1f45d54738bccbd4ecdaa1be03)
+- [webpack 설정 점검](https://utopian-galley-07b.notion.site/webpack-80ae863a4a3643b8ad647a9df1b89de2)
+- [PWA](https://utopian-galley-07b.notion.site/PWA-3056dbe8fe6b4c6384e103141e9ba6ba)
+
