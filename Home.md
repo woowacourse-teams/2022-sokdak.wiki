@@ -48,3 +48,10 @@
 - [조시의 Proxy]()
 - [크리스의 CI/CD]()
 
+<br>
+
+## 토론 & 회의
+
+- [인증/인가 점검](https://github.com/woowacourse-teams/2022-sokdak/discussions/612)
+
+
