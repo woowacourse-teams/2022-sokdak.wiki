@@ -1,1 +1,37 @@
-Welcome to the 2022-sokdak wiki!
+안녕하세요 👋 `속닥속닥`팀의 위키입니다 😴  
+도움이 필요하시면 Issue 혹은 Discussion을 이용해주세요! 
+
+[![Release](https://img.shields.io/github/v/release/woowacourse-teams/2022-sokdak?color=000000)](https://github.com/woowacourse-teams/2022-sokdak/releases/tag/1.2)
+[![tistory](http://img.shields.io/badge/-Tistory-black?style=flat&logo=tistory&logoColor=white&link=https://sokdak-sokdak.tistory.com/)](https://sokdak-sokdak.tistory.com/)
+[![instagram](http://img.shields.io/badge/-Instagram-E4405F?style=flat&logo=instagram&logoColor=white&link=https://github.com/woowacourse-teams/2022-sokdak/wiki)](https://www.instagram.com/sokdak_x2/)
+
+<br>
+
+## 개발관련 이야기 
+
+### [기술 블로그](https://sokdak-sokdak.tistory.com/)
+
+- [JPA에서 엔티티 저장 시간을 자동 생성하는 방법](https://sokdak-sokdak.tistory.com/2)
+- [스프링 STMP 도입하기](https://sokdak-sokdak.tistory.com/3)
+- [연관관계 편의메서드를 사용해야 하는 이유](https://sokdak-sokdak.tistory.com/4)
+- [우당탕탕 테스트 격리 트러블 슈팅기](https://sokdak-sokdak.tistory.com/5)
+- [@Transactional 왜 안됨..?](https://sokdak-sokdak.tistory.com/6)
+- [HTTPS 적용기](https://sokdak-sokdak.tistory.com/7)
+- [Jenkins의 Mulitbranch Pipeline을 통한 CI/CD](https://sokdak-sokdak.tistory.com/8)
+- [Spring REST Docs 세팅기🚀](https://sokdak-sokdak.tistory.com/9)
+- [타임머신 테스트 하기🕰(feat.LocalDateTime.now(clock))](https://sokdak-sokdak.tistory.com/10)
+- [Refresh Token으로 자동로그인 구현하기](https://sokdak-sokdak.tistory.com/11)
+- [잡히지 않는 쿠키](https://sokdak-sokdak.tistory.com/12)
+- [암호화를 어디서 어떻게 해야할까?](https://sokdak-sokdak.tistory.com/13)
+- [Spring Data JPA 페이징 방식 : Page vs Slice (vs List)](https://sokdak-sokdak.tistory.com/14)
+- [Static 메소드를 Mocking 하지 말자! (feat. LocalDate.now(Clock clock))](https://sokdak-sokdak.tistory.com/15)
+- [프론트엔드 성능측정](https://sokdak-sokdak.tistory.com/16)
+- [git merge, rebase merge, squash merge](https://sokdak-sokdak.tistory.com/17)
+- [Squash Merge 후 Rebase시 발생하는 문제 해결 과정😂](https://sokdak-sokdak.tistory.com/18)
+- [Jenkins Multibranch Pipeline 개선기](https://sokdak-sokdak.tistory.com/19)
+- [부하테스트](https://sokdak-sokdak.tistory.com/20)
+- [스레드 개수 및 스레드 풀 설정](https://sokdak-sokdak.tistory.com/21)
+
+### WIKI 
+
+- [[프론트엔드 캐싱 전략]]
