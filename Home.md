@@ -39,3 +39,11 @@
 - [webpack 설정 점검](https://utopian-galley-07b.notion.site/webpack-80ae863a4a3643b8ad647a9df1b89de2)
 - [PWA](https://utopian-galley-07b.notion.site/PWA-3056dbe8fe6b4c6384e103141e9ba6ba)
 
+<br>
+
+## 팀코톡
+
+- [무비의 Web server vs WAS](https://utopian-galley-07b.notion.site/Web-Server-vs-WAS-cdb7cf2e0daa49ed9f03fd27cc5ed9d9)
+- [동키콩의 HTTP]()
+- [조시의 Proxy]()
+
