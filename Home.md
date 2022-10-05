@@ -32,6 +32,6 @@
 - [부하테스트](https://sokdak-sokdak.tistory.com/20)
 - [스레드 개수 및 스레드 풀 설정](https://sokdak-sokdak.tistory.com/21)
 
-### WIKI 
+### 개발 일지
 
 - [[프론트엔드 캐싱 전략]]
