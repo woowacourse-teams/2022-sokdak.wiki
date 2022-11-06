@@ -43,7 +43,7 @@
 <br>
 
 ## 팀코톡
-
+- [이스트의 rebase vs merge]()
 - [무비의 Web server vs WAS](https://utopian-galley-07b.notion.site/Web-Server-vs-WAS-cdb7cf2e0daa49ed9f03fd27cc5ed9d9)
 - [동키콩의 HTTP]()
 - [조시의 Proxy]()
